@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <header>
+        <h1>Registration Form</h1>
+        
+    </header>
+    <form action="file1.html" method="post">
+        <label for="username">Username:</label>
+        <input type="text" name="username" placeholder="Enter your username" required>
+       <br>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" placeholder="Enter your password" required>
+         <br>
+         
+         <label for="email">Email:</label>
+         <input type="email" name="email" placeholder="Enter your email"><br>
+         
+         <label for="number">Number:</label>
+         <input type="tel" name="number" placeholder="Enter your number" required pattern="[0-9]{10}"><br>
+
+        <label for="gender">Gender:</label>
+
+        <label for="Male">Male</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="Female">Female</label>
+        <input type="radio" id="female" name="gender" value="female"><br>
+       
+        <input type="submit" value="Submit"><br>
+        <input type="reset" value="Reset">
+        </form>
+    </body>
